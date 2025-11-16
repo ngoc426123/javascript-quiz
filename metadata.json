@@ -1,0 +1,5 @@
+{
+  "name": "JavaScript Pro Quiz",
+  "description": "An interactive quiz application designed to enhance your JavaScript programming skills. It generates diverse, random multiple-choice questions from various topics and levels to challenge and educate developers.",
+  "requestFramePermissions": []
+}
